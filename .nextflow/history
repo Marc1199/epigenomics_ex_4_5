@@ -1,0 +1,1 @@
+2026-02-17 12:27:10	-	suspicious_bell	-	47c471b6f465e13f7bbe3469bab7e20891e48f8c	967192b7-5e0a-4dc1-8d35-c342d9a2f056	nextflow run guigolab/chip-nf -dsl1 -r v0.2.3 --index pipeline.index.tsv --genome refs/GRCh38.primary_assembly.genome.chr19.fa --genomeSize hs -with-docker

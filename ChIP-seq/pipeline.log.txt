@@ -1,0 +1,36 @@
+N E X T F L O W  ~  version 22.04.0
+NOTE: Your local project version looks outdated - a different revision is available in the remote repository [fc62a2d562]
+Launching `https://github.com/guigolab/chip-nf` [sick_mcnulty] DSL1 - revision: 47c471b6f4 [v0.2.3]
+
+C H I P - N F ~ ChIP-seq Pipeline
+---------------------------------
+
+General parameters
+------------------
+
+Index File             : pipeline.index.tsv
+Genome File            : refs/GRCh38.primary_assembly.genome.chr19.fa
+Genome Index File      : -
+MACS2 Genome Size      : hs
+Global Fragment Length : 0
+Database file          : chipseq-pipeline.db
+Remove Duplicates      : false
+Shift                  : false
+Rescale Peaks          : false
+
+Mapping parameters
+------------------
+
+Max Mismatches         : 2
+Max Multimaps          : 10
+Minimum Matched Bases  : 0.8
+Low Quality Threshold  : 26
+
+Zerone parameters
+-----------------
+
+Confidence Threshold   : 0
+
+No such file: /media/marc/copies documents/Marc/Master_Data_Omics/Epigenomics/epigenomics_uvic/ChIP-seq/pipeline.index.tsv
+
+ -- Check script '/home/marc/.nextflow/assets/guigolab/chip-nf/chipseq-pipeline.nf' at line: 124 or see '.nextflow.log' file for more details

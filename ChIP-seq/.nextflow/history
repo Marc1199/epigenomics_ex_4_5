@@ -1,0 +1,2 @@
+2026-02-17 12:11:29	2m 54s	hopeful_fermi	OK	47c471b6f465e13f7bbe3469bab7e20891e48f8c	a1d2739e-c296-4fc5-9745-1f0319d5d4e3	nextflow run guigolab/chip-nf -dsl1 -r v0.2.3 --index pipeline.index.tsv --genome refs/GRCh38.primary_assembly.genome.chr19.fa --genomeSize hs -with-docker
+2026-02-17 12:27:52	3m 4s	suspicious_waddington	OK	47c471b6f465e13f7bbe3469bab7e20891e48f8c	a8a173b1-0a29-4ace-864f-df544167b94a	nextflow run guigolab/chip-nf -dsl1 -r v0.2.3 --index pipeline.index.tsv --genome refs/GRCh38.primary_assembly.genome.chr19.fa --genomeSize hs -with-docker

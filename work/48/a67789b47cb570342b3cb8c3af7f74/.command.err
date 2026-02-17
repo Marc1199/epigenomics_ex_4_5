@@ -1,0 +1,3 @@
+open: No such file or directory
+[_razf_open] fail to open GRCh38.primary_assembly.genome.chr19.fa
+[fai_build] fail to open the FASTA file GRCh38.primary_assembly.genome.chr19.fa

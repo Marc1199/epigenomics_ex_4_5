@@ -1,0 +1,10 @@
+ChIP-seq/work/
+ChIP-seq/data/fastq.files/
+ChIP-seq/refs/
+ChIP-seq/annotation/*.gtf
+ChIP-seq/chip-nf/
+bin/
+*.fa
+*.gem
+*.fastq.gz
+*.bigBed
